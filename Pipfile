@@ -6,6 +6,11 @@ name = "pypi"
 [packages]
 django = "*"
 mysqlclient = "*"
+djangorestframework = "*"
+djangorestframework-simplejwt = "*"
+django-filter = "*"
+pillow = "*"     # For image uploads (profile pictures)
+
 
 [dev-packages]
 
